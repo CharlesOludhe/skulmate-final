@@ -1,0 +1,620 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.22.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Administrator\Desktop\skulmate-final\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:C:\Users\Administrator\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm uninstall @vitejs/plugin-react
+8 verbose argv "uninstall" "@vitejs/plugin-react" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\Administrator\Desktop\skulmate-final\.npm-cache\_logs\2026-06-06T18_46_07_267Z-
+10 verbose logfile C:\Users\Administrator\Desktop\skulmate-final\.npm-cache\_logs\2026-06-06T18_46_07_267Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+15 silly reify mark retired [
+15 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\convert-source-map'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\debug'
+16 silly reify ]
+17 silly reify mark retired [
+17 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\gensync'
+17 silly reify ]
+18 silly reify mark retired [
+18 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\json5',
+18 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\json5',
+18 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\json5.cmd',
+18 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\json5.ps1'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\js-tokens'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\ms'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\jsesc',
+21 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\jsesc',
+21 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\jsesc.cmd',
+21 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\jsesc.ps1'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\lru-cache'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\react-refresh'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\semver',
+24 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\semver',
+24 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\semver.cmd',
+24 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\semver.ps1'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\yallist'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\code-frame'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\generator'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\core'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-module-imports'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-globals'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\compat-data'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-compilation-targets'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-plugin-utils'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-validator-identifier'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\parser',
+35 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\parser',
+35 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\parser.cmd',
+35 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\parser.ps1'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\plugin-transform-react-jsx-self'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-module-transforms'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-string-parser'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\plugin-transform-react-jsx-source'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\traverse'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\template'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\types'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-validator-option'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rolldown\\pluginutils'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@jridgewell\\remapping'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\babel__core'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\babel__generator'
+47 silly reify ]
+48 silly reify mark retired [
+48 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\babel__template'
+48 silly reify ]
+49 silly reify mark retired [
+49 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@vitejs\\plugin-react'
+49 silly reify ]
+50 silly reify mark retired [
+50 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helpers'
+50 silly reify ]
+51 silly reify mark retired [
+51 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\babel__traverse'
+51 silly reify ]
+52 silly reify moves {
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\convert-source-map': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.convert-source-map-v7nYaW2d',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\debug': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.debug-KiK567Yx',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\gensync': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.gensync-B3PfnIta',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\json5': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.json5-nEFNdw6s',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\json5': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.json5-Cgmzfy9I',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\json5.cmd': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.json5.cmd-MpNrllWM',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\json5.ps1': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.json5.ps1-wiXtNlpF',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\js-tokens': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.js-tokens-stkV8EKF',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\ms': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.ms-Mq68S63B',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\jsesc': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.jsesc-8qMjfK3g',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\jsesc': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.jsesc-rPyHhbAL',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\jsesc.cmd': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.jsesc.cmd-9kpK1dtk',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\jsesc.ps1': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.jsesc.ps1-At9h0zR8',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\lru-cache': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.lru-cache-vTl1jZ0u',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\react-refresh': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.react-refresh-QGH4fPI7',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\semver': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.semver-zc3FIW2w',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\semver': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.semver-eNsajrbY',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\semver.cmd': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.semver.cmd-xBmBHdSQ',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\semver.ps1': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.semver.ps1-gkVxurAT',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\yallist': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.yallist-CE9bO9kv',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\code-frame': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.code-frame-E2thZBoP',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\generator': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.generator-vTgaOWBC',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\core': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.core-dG9bSrNd',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-module-imports': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helper-module-imports-LAwf1omg',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-globals': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helper-globals-75XAcUkA',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\compat-data': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.compat-data-QQNU5jjg',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-compilation-targets': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helper-compilation-targets-PJ1Z55Jv',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-plugin-utils': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helper-plugin-utils-IqzWAHG9',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-validator-identifier': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helper-validator-identifier-UlKFNcaj',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\parser': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.parser-wIztWJkn',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\parser': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.parser-3mG4OGf0',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\parser.cmd': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.parser.cmd-7g1CU2ex',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\parser.ps1': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\.bin\\.parser.ps1-CPkLXA9l',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\plugin-transform-react-jsx-self': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.plugin-transform-react-jsx-self-PfIXVhtv',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-module-transforms': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helper-module-transforms-Ua8gsA2v',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-string-parser': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helper-string-parser-lN9pwhyy',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\plugin-transform-react-jsx-source': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.plugin-transform-react-jsx-source-9ODgYzf5',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\traverse': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.traverse-rmoPDoR3',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\template': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.template-pnT4dyTJ',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\types': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.types-KDjOBjZk',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helper-validator-option': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helper-validator-option-CmUBf4Db',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rolldown\\pluginutils': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rolldown\\.pluginutils-hGhqECp1',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@jridgewell\\remapping': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@jridgewell\\.remapping-8TRS3aNW',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\babel__core': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\.babel__core-rwt1YvF9',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\babel__generator': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\.babel__generator-7trFHyZD',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\babel__template': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\.babel__template-1kmjdqkV',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@vitejs\\plugin-react': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@vitejs\\.plugin-react-If8rLo6F',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\helpers': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@babel\\.helpers-3FagdDF9',
+52 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\babel__traverse': 'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@types\\.babel__traverse-eZm3aT6d'
+52 silly reify }
+53 silly audit bulk request {
+53 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+53 silly audit   '@esbuild/aix-ppc64': [ '0.27.7' ],
+53 silly audit   '@esbuild/android-arm': [ '0.27.7' ],
+53 silly audit   '@esbuild/android-arm64': [ '0.27.7' ],
+53 silly audit   '@esbuild/android-x64': [ '0.27.7' ],
+53 silly audit   '@esbuild/darwin-arm64': [ '0.27.7' ],
+53 silly audit   '@esbuild/darwin-x64': [ '0.27.7' ],
+53 silly audit   '@esbuild/freebsd-arm64': [ '0.27.7' ],
+53 silly audit   '@esbuild/freebsd-x64': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-arm': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-arm64': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-ia32': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-loong64': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-mips64el': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-ppc64': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-riscv64': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-s390x': [ '0.27.7' ],
+53 silly audit   '@esbuild/linux-x64': [ '0.27.7' ],
+53 silly audit   '@esbuild/netbsd-arm64': [ '0.27.7' ],
+53 silly audit   '@esbuild/netbsd-x64': [ '0.27.7' ],
+53 silly audit   '@esbuild/openbsd-arm64': [ '0.27.7' ],
+53 silly audit   '@esbuild/openbsd-x64': [ '0.27.7' ],
+53 silly audit   '@esbuild/openharmony-arm64': [ '0.27.7' ],
+53 silly audit   '@esbuild/sunos-x64': [ '0.27.7' ],
+53 silly audit   '@esbuild/win32-arm64': [ '0.27.7' ],
+53 silly audit   '@esbuild/win32-ia32': [ '0.27.7' ],
+53 silly audit   '@esbuild/win32-x64': [ '0.27.7' ],
+53 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+53 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+53 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+53 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+53 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+53 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+53 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+53 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-android-arm64': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-darwin-arm64': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-darwin-x64': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-freebsd-x64': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-openbsd-x64': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.61.1' ],
+53 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.61.1' ],
+53 silly audit   '@types/estree': [ '1.0.9' ],
+53 silly audit   'any-promise': [ '1.3.0' ],
+53 silly audit   anymatch: [ '3.1.3' ],
+53 silly audit   arg: [ '5.0.2' ],
+53 silly audit   autoprefixer: [ '10.5.0' ],
+53 silly audit   'baseline-browser-mapping': [ '2.10.34' ],
+53 silly audit   'binary-extensions': [ '2.3.0' ],
+53 silly audit   braces: [ '3.0.3' ],
+53 silly audit   browserslist: [ '4.28.2' ],
+53 silly audit   'camelcase-css': [ '2.0.1' ],
+53 silly audit   'caniuse-lite': [ '1.0.30001797' ],
+53 silly audit   chokidar: [ '3.6.0' ],
+53 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+53 silly audit   commander: [ '4.1.1' ],
+53 silly audit   cssesc: [ '3.0.0' ],
+53 silly audit   didyoumean: [ '1.2.2' ],
+53 silly audit   dlv: [ '1.1.3' ],
+53 silly audit   'electron-to-chromium': [ '1.5.368' ],
+53 silly audit   'es-errors': [ '1.3.0' ],
+53 silly audit   esbuild: [ '0.27.7' ],
+53 silly audit   escalade: [ '3.2.0' ],
+53 silly audit   'fast-glob': [ '3.3.3' ],
+53 silly audit   fastq: [ '1.20.1' ],
+53 silly audit   'fill-range': [ '7.1.1' ],
+53 silly audit   'fraction.js': [ '5.3.4' ],
+53 silly audit   fsevents: [ '2.3.3' ],
+53 silly audit   'function-bind': [ '1.1.2' ],
+53 silly audit   hasown: [ '2.0.4' ],
+53 silly audit   'is-binary-path': [ '2.1.0' ],
+53 silly audit   'is-core-module': [ '2.16.2' ],
+53 silly audit   'is-extglob': [ '2.1.1' ],
+53 silly audit   'is-glob': [ '4.0.3' ],
+53 silly audit   'is-number': [ '7.0.0' ],
+53 silly audit   jiti: [ '1.21.7' ],
+53 silly audit   lilconfig: [ '3.1.3' ],
+53 silly audit   'lines-and-columns': [ '1.2.4' ],
+53 silly audit   'lucide-react': [ '0.544.0' ],
+53 silly audit   merge2: [ '1.4.1' ],
+53 silly audit   micromatch: [ '4.0.8' ],
+53 silly audit   mz: [ '2.7.0' ],
+53 silly audit   nanoid: [ '3.3.12' ],
+53 silly audit   'node-releases': [ '2.0.47' ],
+53 silly audit   'normalize-path': [ '3.0.0' ],
+53 silly audit   'object-assign': [ '4.1.1' ],
+53 silly audit   'object-hash': [ '3.0.0' ],
+53 silly audit   'path-parse': [ '1.0.7' ],
+53 silly audit   picocolors: [ '1.1.1' ],
+53 silly audit   picomatch: [ '2.3.2', '4.0.4' ],
+53 silly audit   pify: [ '2.3.0' ],
+53 silly audit   pirates: [ '4.0.7' ],
+53 silly audit   postcss: [ '8.5.15' ],
+53 silly audit   'postcss-import': [ '15.1.0' ],
+53 silly audit   'postcss-js': [ '4.1.0' ],
+53 silly audit   'postcss-load-config': [ '6.0.1' ],
+53 silly audit   'postcss-nested': [ '6.2.0' ],
+53 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+53 silly audit   'postcss-value-parser': [ '4.2.0' ],
+53 silly audit   'queue-microtask': [ '1.2.3' ],
+53 silly audit   react: [ '19.2.7' ],
+53 silly audit   'react-dom': [ '19.2.7' ],
+53 silly audit   'read-cache': [ '1.0.0' ],
+53 silly audit   readdirp: [ '3.6.0' ],
+53 silly audit   resolve: [ '1.22.12' ],
+53 silly audit   reusify: [ '1.1.0' ],
+53 silly audit   rollup: [ '4.61.1' ],
+53 silly audit   'run-parallel': [ '1.2.0' ],
+53 silly audit   scheduler: [ '0.27.0' ],
+53 silly audit   'source-map-js': [ '1.2.1' ],
+53 silly audit   sucrase: [ '3.35.1' ],
+53 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+53 silly audit   tailwindcss: [ '3.4.19' ],
+53 silly audit   thenify: [ '3.3.1' ],
+53 silly audit   'thenify-all': [ '1.6.0' ],
+53 silly audit   tinyglobby: [ '0.2.17' ],
+53 silly audit   fdir: [ '6.5.0' ],
+53 silly audit   'to-regex-range': [ '5.0.1' ],
+53 silly audit   'ts-interface-checker': [ '0.1.13' ],
+53 silly audit   'update-browserslist-db': [ '1.2.3' ],
+53 silly audit   'util-deprecate': [ '1.0.2' ],
+53 silly audit   vite: [ '7.3.5' ]
+53 silly audit }
+54 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\fsevents
+55 silly reify mark deleted [
+55 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\fsevents'
+55 silly reify ]
+56 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-win32-ia32-msvc
+57 silly reify mark deleted [
+57 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+57 silly reify ]
+58 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-win32-arm64-msvc
+59 silly reify mark deleted [
+59 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+59 silly reify ]
+60 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-openharmony-arm64
+61 silly reify mark deleted [
+61 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-openharmony-arm64'
+61 silly reify ]
+62 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-openbsd-x64
+63 silly reify mark deleted [
+63 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-openbsd-x64'
+63 silly reify ]
+64 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-x64-musl
+65 silly reify mark deleted [
+65 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-x64-musl'
+65 silly reify ]
+66 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-x64-gnu
+67 silly reify mark deleted [
+67 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+67 silly reify ]
+68 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-s390x-gnu
+69 silly reify mark deleted [
+69 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+69 silly reify ]
+70 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-riscv64-musl
+71 silly reify mark deleted [
+71 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+71 silly reify ]
+72 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-riscv64-gnu
+73 silly reify mark deleted [
+73 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+73 silly reify ]
+74 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-ppc64-musl
+75 silly reify mark deleted [
+75 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-ppc64-musl'
+75 silly reify ]
+76 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-ppc64-gnu
+77 silly reify mark deleted [
+77 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-ppc64-gnu'
+77 silly reify ]
+78 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-loong64-musl
+79 silly reify mark deleted [
+79 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-loong64-musl'
+79 silly reify ]
+80 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-loong64-gnu
+81 silly reify mark deleted [
+81 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-loong64-gnu'
+81 silly reify ]
+82 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-arm64-musl
+83 silly reify mark deleted [
+83 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+83 silly reify ]
+84 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-arm64-gnu
+85 silly reify mark deleted [
+85 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+85 silly reify ]
+86 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-arm-musleabihf
+87 silly reify mark deleted [
+87 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+87 silly reify ]
+88 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-linux-arm-gnueabihf
+89 silly reify mark deleted [
+89 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+89 silly reify ]
+90 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-freebsd-x64
+91 silly reify mark deleted [
+91 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-freebsd-x64'
+91 silly reify ]
+92 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-freebsd-arm64
+93 silly reify mark deleted [
+93 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-freebsd-arm64'
+93 silly reify ]
+94 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-darwin-x64
+95 silly reify mark deleted [
+95 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-darwin-x64'
+95 silly reify ]
+96 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-darwin-arm64
+97 silly reify mark deleted [
+97 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-darwin-arm64'
+97 silly reify ]
+98 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-android-arm64
+99 silly reify mark deleted [
+99 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-android-arm64'
+99 silly reify ]
+100 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@rollup\rollup-android-arm-eabi
+101 silly reify mark deleted [
+101 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@rollup\\rollup-android-arm-eabi'
+101 silly reify ]
+102 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\win32-ia32
+103 silly reify mark deleted [
+103 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\win32-ia32'
+103 silly reify ]
+104 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\win32-arm64
+105 silly reify mark deleted [
+105 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\win32-arm64'
+105 silly reify ]
+106 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\sunos-x64
+107 silly reify mark deleted [
+107 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\sunos-x64'
+107 silly reify ]
+108 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\openharmony-arm64
+109 silly reify mark deleted [
+109 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\openharmony-arm64'
+109 silly reify ]
+110 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\openbsd-x64
+111 silly reify mark deleted [
+111 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\openbsd-x64'
+111 silly reify ]
+112 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\openbsd-arm64
+113 silly reify mark deleted [
+113 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\openbsd-arm64'
+113 silly reify ]
+114 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\netbsd-x64
+115 silly reify mark deleted [
+115 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\netbsd-x64'
+115 silly reify ]
+116 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\netbsd-arm64
+117 silly reify mark deleted [
+117 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\netbsd-arm64'
+117 silly reify ]
+118 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-x64
+119 silly reify mark deleted [
+119 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-x64'
+119 silly reify ]
+120 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-s390x
+121 silly reify mark deleted [
+121 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-s390x'
+121 silly reify ]
+122 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-riscv64
+123 silly reify mark deleted [
+123 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-riscv64'
+123 silly reify ]
+124 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-ppc64
+125 silly reify mark deleted [
+125 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-ppc64'
+125 silly reify ]
+126 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-mips64el
+127 silly reify mark deleted [
+127 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-mips64el'
+127 silly reify ]
+128 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-loong64
+129 silly reify mark deleted [
+129 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-loong64'
+129 silly reify ]
+130 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-ia32
+131 silly reify mark deleted [
+131 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-ia32'
+131 silly reify ]
+132 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-arm64
+133 silly reify mark deleted [
+133 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-arm64'
+133 silly reify ]
+134 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\linux-arm
+135 silly reify mark deleted [
+135 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\linux-arm'
+135 silly reify ]
+136 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\freebsd-x64
+137 silly reify mark deleted [
+137 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\freebsd-x64'
+137 silly reify ]
+138 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\freebsd-arm64
+139 silly reify mark deleted [
+139 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\freebsd-arm64'
+139 silly reify ]
+140 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\darwin-x64
+141 silly reify mark deleted [
+141 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\darwin-x64'
+141 silly reify ]
+142 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\darwin-arm64
+143 silly reify mark deleted [
+143 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\darwin-arm64'
+143 silly reify ]
+144 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\android-x64
+145 silly reify mark deleted [
+145 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\android-x64'
+145 silly reify ]
+146 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\android-arm64
+147 silly reify mark deleted [
+147 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\android-arm64'
+147 silly reify ]
+148 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\android-arm
+149 silly reify mark deleted [
+149 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\android-arm'
+149 silly reify ]
+150 verbose reify failed optional dependency C:\Users\Administrator\Desktop\skulmate-final\node_modules\@esbuild\aix-ppc64
+151 silly reify mark deleted [
+151 silly reify   'C:\\Users\\Administrator\\Desktop\\skulmate-final\\node_modules\\@esbuild\\aix-ppc64'
+151 silly reify ]
+152 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 587ms
+153 silly audit report {}
+154 silly ADD
+155 silly ADD
+156 silly ADD
+157 silly ADD
+158 silly ADD
+159 silly ADD
+160 silly ADD
+161 silly ADD
+162 silly ADD
+163 silly ADD
+164 silly ADD
+165 silly ADD
+166 silly ADD
+167 silly ADD
+168 silly ADD
+169 silly ADD
+170 silly ADD
+171 silly ADD
+172 silly ADD
+173 silly ADD
+174 silly ADD
+175 silly ADD
+176 silly ADD
+177 silly ADD
+178 silly ADD
+179 silly ADD
+180 silly ADD
+181 silly ADD
+182 silly ADD
+183 silly ADD
+184 silly ADD
+185 silly ADD
+186 silly ADD
+187 silly ADD
+188 silly ADD
+189 silly ADD
+190 silly ADD
+191 silly ADD
+192 silly ADD
+193 silly ADD
+194 silly ADD
+195 silly ADD
+196 silly ADD
+197 silly ADD
+198 silly ADD
+199 silly ADD
+200 silly ADD
+201 silly ADD
+202 silly ADD
+203 silly REMOVE node_modules/@types/babel__traverse
+204 silly REMOVE node_modules/@babel/helpers
+205 silly REMOVE node_modules/@vitejs/plugin-react
+206 silly REMOVE node_modules/@types/babel__template
+207 silly REMOVE node_modules/@types/babel__generator
+208 silly REMOVE node_modules/@types/babel__core
+209 silly REMOVE node_modules/@jridgewell/remapping
+210 silly REMOVE node_modules/@rolldown/pluginutils
+211 silly REMOVE node_modules/@babel/helper-validator-option
+212 silly REMOVE node_modules/@babel/types
+213 silly REMOVE node_modules/@babel/template
+214 silly REMOVE node_modules/@babel/traverse
+215 silly REMOVE node_modules/@babel/plugin-transform-react-jsx-source
+216 silly REMOVE node_modules/@babel/helper-string-parser
+217 silly REMOVE node_modules/@babel/helper-module-transforms
+218 silly REMOVE node_modules/@babel/plugin-transform-react-jsx-self
+219 silly REMOVE node_modules/@babel/parser
+220 silly REMOVE node_modules/@babel/helper-validator-identifier
+221 silly REMOVE node_modules/@babel/helper-plugin-utils
+222 silly REMOVE node_modules/@babel/helper-compilation-targets
+223 silly REMOVE node_modules/@babel/compat-data
+224 silly REMOVE node_modules/@babel/helper-globals
+225 silly REMOVE node_modules/@babel/helper-module-imports
+226 silly REMOVE node_modules/@babel/core
+227 silly REMOVE node_modules/@babel/generator
+228 silly REMOVE node_modules/@babel/code-frame
+229 silly REMOVE node_modules/yallist
+230 silly REMOVE node_modules/semver
+231 silly REMOVE node_modules/react-refresh
+232 silly REMOVE node_modules/lru-cache
+233 silly REMOVE node_modules/jsesc
+234 silly REMOVE node_modules/ms
+235 silly REMOVE node_modules/js-tokens
+236 silly REMOVE node_modules/json5
+237 silly REMOVE node_modules/gensync
+238 silly REMOVE node_modules/debug
+239 silly REMOVE node_modules/convert-source-map
+240 verbose cwd C:\Users\Administrator\Desktop\skulmate-final
+241 verbose os Windows_NT 10.0.19045
+242 verbose node v22.22.0
+243 verbose npm  v10.9.4
+244 verbose exit 0
+245 info ok
