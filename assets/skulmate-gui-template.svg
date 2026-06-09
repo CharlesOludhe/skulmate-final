@@ -1,0 +1,291 @@
+<svg width="1800" height="1200" viewBox="0 0 1800 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1800" y2="1200">
+      <stop stop-color="#020712"/>
+      <stop offset="0.5" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#050714"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1778ff"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10b981"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+    <style>
+      .title{font:700 52px Inter,Segoe UI,Arial,sans-serif;fill:#f8fafc}
+      .subtitle{font:500 24px Inter,Segoe UI,Arial,sans-serif;fill:#94a3b8}
+      .section{font:700 22px Inter,Segoe UI,Arial,sans-serif;fill:#f8fafc}
+      .small{font:500 15px Inter,Segoe UI,Arial,sans-serif;fill:#94a3b8}
+      .micro{font:700 12px Inter,Segoe UI,Arial,sans-serif;fill:#7dd3fc}
+      .label{font:700 14px Inter,Segoe UI,Arial,sans-serif;fill:#e2e8f0}
+      .body{font:500 13px Inter,Segoe UI,Arial,sans-serif;fill:#a9b7c8}
+      .phone{fill:#07101b;stroke:#2a384d;stroke-width:2}
+      .panel{fill:#0d1726;stroke:#233047;stroke-width:1.4}
+      .soft{fill:#111c2c;stroke:#26364f;stroke-width:1}
+      .muted{fill:#94a3b8}
+      .white{fill:#f8fafc}
+      .blueText{fill:#60a5fa}
+      .greenText{fill:#34d399}
+      .violetText{fill:#a78bfa}
+    </style>
+  </defs>
+
+  <rect width="1800" height="1200" fill="url(#bg)"/>
+  <circle cx="165" cy="164" r="260" fill="#1778ff" opacity="0.12"/>
+  <circle cx="1505" cy="300" r="320" fill="#7c3aed" opacity="0.12"/>
+  <circle cx="1100" cy="1110" r="280" fill="#10b981" opacity="0.08"/>
+
+  <g transform="translate(70 60)">
+    <rect x="0" y="0" width="92" height="92" rx="28" fill="#020712" stroke="#1f2b3d" stroke-width="2"/>
+    <path d="M58 19C44 21 34 30 33 42C31 58 49 61 48 72C47 80 37 83 25 81C42 94 68 84 68 66C68 51 49 49 50 38C51 30 59 25 73 25C69 21 64 19 58 19Z" fill="#f8fafc"/>
+    <path d="M53 18C46 23 44 31 47 38C49 30 57 25 73 25C67 20 60 18 53 18Z" fill="#1778ff"/>
+    <path d="M33 78C46 86 60 84 68 73C58 81 45 83 33 78Z" fill="#fb923c"/>
+    <text x="112" y="38" class="title">Skulmate GUI Template</text>
+    <text x="112" y="75" class="subtitle">Mobile-first AI learning workspace with Libraries, planning, and PDF study memory</text>
+  </g>
+
+  <g transform="translate(72 185)">
+    <rect x="0" y="0" width="1656" height="86" rx="24" class="panel"/>
+    <g transform="translate(28 22)">
+      <rect x="0" y="0" width="184" height="42" rx="21" fill="#10213a" stroke="#2563eb"/>
+      <text x="22" y="27" class="label">Dark first</text>
+      <rect x="204" y="0" width="215" height="42" rx="21" fill="#111827" stroke="#334155"/>
+      <text x="226" y="27" class="label">Light theme ready</text>
+      <rect x="439" y="0" width="235" height="42" rx="21" fill="#0b2a22" stroke="#10b981"/>
+      <text x="461" y="27" class="label">Resource-aware AI</text>
+      <rect x="694" y="0" width="250" height="42" rx="21" fill="#21163c" stroke="#7c3aed"/>
+      <text x="716" y="27" class="label">Planner plus progress</text>
+    </g>
+    <text x="1110" y="36" class="micro">PRIMARY NAV</text>
+    <text x="1110" y="61" class="small">Home / Libraries / AI Learn / Planner / Profile</text>
+  </g>
+
+  <!-- Phone 1: Login -->
+  <g transform="translate(72 315)" filter="url(#shadow)">
+    <text x="0" y="-20" class="section">1. Login and onboarding</text>
+    <rect width="250" height="510" rx="34" class="phone"/>
+    <rect x="18" y="18" width="214" height="474" rx="26" fill="#08111d"/>
+    <circle cx="125" cy="92" r="42" fill="#0f172a" stroke="#2563eb"/>
+    <path d="M139 63C126 65 116 73 116 84C115 98 131 100 130 110C129 118 119 120 109 118C124 130 148 121 148 105C148 91 132 90 133 80C134 73 141 69 154 69C150 65 145 63 139 63Z" fill="#f8fafc"/>
+    <text x="45" y="166" class="section">Welcome to</text>
+    <text x="56" y="195" font-family="Inter,Segoe UI,Arial" font-size="28" font-weight="800" fill="#60a5fa">Skulmate</text>
+    <text x="42" y="229" class="body">Your AI study partner</text>
+    <rect x="30" y="278" width="190" height="42" rx="16" fill="url(#blue)"/>
+    <text x="74" y="304" class="label">Get Started</text>
+    <rect x="30" y="337" width="190" height="44" rx="16" class="soft"/>
+    <text x="48" y="364" class="body">School email</text>
+    <rect x="30" y="395" width="190" height="44" rx="16" class="soft"/>
+    <text x="48" y="422" class="body">Password</text>
+  </g>
+
+  <!-- Phone 2: Home -->
+  <g transform="translate(355 315)" filter="url(#shadow)">
+    <text x="0" y="-20" class="section">2. Home dashboard</text>
+    <rect width="250" height="510" rx="34" class="phone"/>
+    <rect x="18" y="18" width="214" height="474" rx="26" fill="#08111d"/>
+    <text x="33" y="62" class="micro">GOOD MORNING</text>
+    <text x="33" y="90" class="section">Charles</text>
+    <rect x="30" y="120" width="190" height="128" rx="24" fill="url(#blue)"/>
+    <text x="48" y="154" font-family="Inter,Segoe UI,Arial" font-size="24" font-weight="800" fill="#fff">Business Law</text>
+    <text x="48" y="181" class="body" fill="#dbeafe">Unit 2 - Contract Law</text>
+    <circle cx="166" cy="198" r="34" fill="#07101b" opacity="0.85"/>
+    <text x="145" y="207" font-family="Inter,Segoe UI,Arial" font-size="22" font-weight="800" fill="#fff">68%</text>
+    <rect x="48" y="208" width="86" height="30" rx="15" fill="#ffffff"/>
+    <text x="63" y="228" font-family="Inter,Segoe UI,Arial" font-size="12" font-weight="800" fill="#2563eb">Continue</text>
+    <text x="30" y="288" class="section">Today's Plan</text>
+    <g transform="translate(30 310)">
+      <rect width="190" height="48" rx="16" class="soft"/>
+      <rect x="13" y="11" width="26" height="26" rx="8" fill="#123d75"/>
+      <text x="50" y="22" class="label">Read highlights</text>
+      <text x="50" y="39" class="body">45 min</text>
+    </g>
+    <g transform="translate(30 368)">
+      <rect width="190" height="48" rx="16" class="soft"/>
+      <rect x="13" y="11" width="26" height="26" rx="8" fill="#0b3b2f"/>
+      <text x="50" y="22" class="label">10 questions</text>
+      <text x="50" y="39" class="body">AI practice</text>
+    </g>
+    <rect x="48" y="458" width="154" height="2" rx="1" fill="#233047"/>
+    <circle cx="58" cy="459" r="10" fill="#2563eb"/>
+    <circle cx="106" cy="459" r="10" fill="#334155"/>
+    <circle cx="154" cy="459" r="18" fill="url(#blue)"/>
+    <circle cx="202" cy="459" r="10" fill="#334155"/>
+  </g>
+
+  <!-- Phone 3: Libraries -->
+  <g transform="translate(638 315)" filter="url(#shadow)">
+    <text x="0" y="-20" class="section">3. Libraries</text>
+    <rect width="250" height="510" rx="34" class="phone"/>
+    <rect x="18" y="18" width="214" height="474" rx="26" fill="#08111d"/>
+    <text x="32" y="62" class="section">Libraries</text>
+    <rect x="30" y="88" width="190" height="38" rx="15" class="soft"/>
+    <text x="48" y="112" class="body">Search resources</text>
+    <g transform="translate(30 150)">
+      <rect width="190" height="70" rx="18" fill="#10213a" stroke="#2563eb"/>
+      <rect x="14" y="17" width="36" height="36" rx="12" fill="url(#blue)"/>
+      <text x="63" y="30" class="label">Business Law</text>
+      <text x="63" y="50" class="body">4 resources</text>
+      <rect x="63" y="58" width="92" height="5" rx="3" fill="#233047"/>
+      <rect x="63" y="58" width="63" height="5" rx="3" fill="#22d3ee"/>
+    </g>
+    <g transform="translate(30 235)">
+      <rect width="190" height="62" rx="18" class="soft"/>
+      <rect x="14" y="13" width="34" height="34" rx="12" fill="#0b3b2f"/>
+      <text x="63" y="28" class="label">Accounting</text>
+      <text x="63" y="47" class="body">2 resources</text>
+    </g>
+    <g transform="translate(30 310)">
+      <rect width="190" height="62" rx="18" class="soft"/>
+      <rect x="14" y="13" width="34" height="34" rx="12" fill="#21163c"/>
+      <text x="63" y="28" class="label">Communication</text>
+      <text x="63" y="47" class="body">1 resource</text>
+    </g>
+    <rect x="30" y="418" width="190" height="42" rx="16" fill="url(#blue)"/>
+    <text x="70" y="444" class="label">Upload Resource</text>
+  </g>
+
+  <!-- Phone 4: AI Chat -->
+  <g transform="translate(921 315)" filter="url(#shadow)">
+    <text x="0" y="-20" class="section">4. Skulmate AI Chat</text>
+    <rect width="250" height="510" rx="34" class="phone"/>
+    <rect x="18" y="18" width="214" height="474" rx="26" fill="#08111d"/>
+    <text x="32" y="58" class="micro">SKULMATE AI</text>
+    <text x="32" y="84" class="section">Business Law</text>
+    <rect x="30" y="102" width="82" height="24" rx="12" fill="#0b3b2f" stroke="#10b981"/>
+    <text x="43" y="119" class="micro" fill="#34d399">4 resources</text>
+    <rect x="118" y="102" width="82" height="24" rx="12" class="soft"/>
+    <text x="132" y="119" class="body">CAT 1</text>
+    <rect x="30" y="150" width="154" height="66" rx="20" class="soft"/>
+    <text x="48" y="174" class="body">Explain consideration</text>
+    <text x="48" y="194" class="body">for CAT 1 revision.</text>
+    <rect x="66" y="235" width="154" height="90" rx="20" fill="#10213a" stroke="#2563eb"/>
+    <text x="84" y="260" class="body">Consideration is the</text>
+    <text x="84" y="280" class="body">value each side gives</text>
+    <text x="84" y="300" class="body">in a contract.</text>
+    <g transform="translate(30 350)">
+      <rect width="74" height="30" rx="15" class="soft"/>
+      <text x="17" y="20" class="body">Quiz</text>
+      <rect x="82" width="88" height="30" rx="15" class="soft"/>
+      <text x="99" y="20" class="body">Flashcards</text>
+    </g>
+    <rect x="30" y="424" width="154" height="42" rx="18" class="soft"/>
+    <text x="48" y="450" class="body">Ask about this Library</text>
+    <circle cx="203" cy="445" r="18" fill="url(#blue)"/>
+  </g>
+
+  <!-- Phone 5: PDF Reader -->
+  <g transform="translate(1204 315)" filter="url(#shadow)">
+    <text x="0" y="-20" class="section">5. PDF study memory</text>
+    <rect width="250" height="510" rx="34" class="phone"/>
+    <rect x="18" y="18" width="214" height="474" rx="26" fill="#08111d"/>
+    <text x="32" y="58" class="micro">PDF READER</text>
+    <text x="32" y="84" class="section">Lecture Notes</text>
+    <rect x="32" y="112" width="186" height="230" rx="14" fill="#f8fafc"/>
+    <text x="48" y="142" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800" fill="#111827">Contract Formation</text>
+    <rect x="48" y="171" width="134" height="9" rx="3" fill="#fde68a"/>
+    <rect x="48" y="190" width="150" height="9" rx="3" fill="#e5e7eb"/>
+    <rect x="48" y="209" width="118" height="9" rx="3" fill="#e5e7eb"/>
+    <rect x="48" y="245" width="138" height="9" rx="3" fill="#bfdbfe"/>
+    <rect x="48" y="264" width="124" height="9" rx="3" fill="#e5e7eb"/>
+    <rect x="48" y="290" width="120" height="34" rx="10" fill="#dbeafe"/>
+    <text x="62" y="312" font-family="Inter,Segoe UI,Arial" font-size="11" font-weight="700" fill="#1e3a8a">AI note saved</text>
+    <g transform="translate(32 360)">
+      <rect width="88" height="34" rx="14" fill="#10213a" stroke="#2563eb"/>
+      <text x="16" y="22" class="body">Explain</text>
+      <rect x="98" width="88" height="34" rx="14" fill="#0b3b2f" stroke="#10b981"/>
+      <text x="112" y="22" class="body">Flashcard</text>
+    </g>
+    <rect x="32" y="410" width="186" height="42" rx="16" class="soft"/>
+    <text x="48" y="436" class="body">Add weak topic to plan</text>
+  </g>
+
+  <!-- Phone 6: Planner -->
+  <g transform="translate(1487 315)" filter="url(#shadow)">
+    <text x="0" y="-20" class="section">6. AI revision planner</text>
+    <rect width="250" height="510" rx="34" class="phone"/>
+    <rect x="18" y="18" width="214" height="474" rx="26" fill="#08111d"/>
+    <text x="32" y="58" class="micro">THIS WEEK</text>
+    <text x="32" y="84" class="section">Revision Plan</text>
+    <rect x="30" y="110" width="190" height="110" rx="22" fill="#10213a" stroke="#2563eb"/>
+    <text x="48" y="140" class="label">AI Plan Builder</text>
+    <text x="48" y="164" class="body">Uses resources, highlights,</text>
+    <text x="48" y="184" class="body">weak topics, and exam date.</text>
+    <rect x="48" y="196" width="126" height="26" rx="13" fill="url(#blue)"/>
+    <text x="62" y="214" class="micro" fill="#fff">Generate plan</text>
+    <g transform="translate(30 250)">
+      <rect width="190" height="48" rx="16" class="soft"/>
+      <text x="16" y="21" class="label">Mon - Read highlights</text>
+      <text x="16" y="39" class="body">Business Law - 45 min</text>
+    </g>
+    <g transform="translate(30 310)">
+      <rect width="190" height="48" rx="16" class="soft"/>
+      <text x="16" y="21" class="label">Tue - Practice questions</text>
+      <text x="16" y="39" class="body">CAT 1 - 30 min</text>
+    </g>
+    <g transform="translate(30 370)">
+      <rect width="190" height="48" rx="16" class="soft"/>
+      <text x="16" y="21" class="label">Wed - Flashcards</text>
+      <text x="16" y="39" class="body">Consideration - 25 min</text>
+    </g>
+  </g>
+
+  <!-- Desktop responsive preview -->
+  <g transform="translate(72 880)" filter="url(#shadow)">
+    <text x="0" y="-24" class="section">Desktop responsive shell</text>
+    <rect width="1040" height="248" rx="28" class="panel"/>
+    <rect x="20" y="20" width="200" height="208" rx="22" fill="#07101b" stroke="#233047"/>
+    <text x="44" y="58" class="section">Skulmate</text>
+    <text x="44" y="88" class="body">Home</text>
+    <text x="44" y="118" class="body">Libraries</text>
+    <text x="44" y="148" class="body">AI Learn</text>
+    <text x="44" y="178" class="body">Planner</text>
+    <rect x="245" y="20" width="500" height="208" rx="22" fill="#08111d" stroke="#233047"/>
+    <text x="275" y="58" class="section">AI Learn - Business Law</text>
+    <rect x="275" y="82" width="118" height="28" rx="14" fill="#0b3b2f"/>
+    <text x="294" y="101" class="micro">4 resources</text>
+    <rect x="275" y="132" width="210" height="48" rx="18" class="soft"/>
+    <text x="294" y="161" class="body">Explain this highlighted section</text>
+    <rect x="500" y="132" width="210" height="62" rx="18" fill="#10213a" stroke="#2563eb"/>
+    <text x="520" y="160" class="body">AI responds using the</text>
+    <text x="520" y="180" class="body">Library context.</text>
+    <rect x="770" y="20" width="250" height="208" rx="22" fill="#08111d" stroke="#233047"/>
+    <text x="795" y="58" class="section">Context</text>
+    <text x="795" y="92" class="body">Resources in scope</text>
+    <text x="795" y="122" class="body">Saved highlights</text>
+    <text x="795" y="152" class="body">Revision sessions</text>
+    <text x="795" y="182" class="body">AI tools</text>
+  </g>
+
+  <!-- Study flow -->
+  <g transform="translate(1160 880)">
+    <text x="0" y="-24" class="section">Core product flow</text>
+    <rect width="568" height="248" rx="28" class="panel"/>
+    <g transform="translate(32 42)">
+      <circle cx="24" cy="24" r="24" fill="url(#blue)"/>
+      <text x="17" y="31" class="label">1</text>
+      <text x="66" y="22" class="label">Upload resources</text>
+      <text x="66" y="44" class="body">PDFs, notes, slides, past papers</text>
+    </g>
+    <g transform="translate(32 102)">
+      <circle cx="24" cy="24" r="24" fill="url(#green)"/>
+      <text x="17" y="31" class="label">2</text>
+      <text x="66" y="22" class="label">AI studies the Library</text>
+      <text x="66" y="44" class="body">Chat, explain, quiz, flashcards</text>
+    </g>
+    <g transform="translate(32 162)">
+      <circle cx="24" cy="24" r="24" fill="#7c3aed"/>
+      <text x="17" y="31" class="label">3</text>
+      <text x="66" y="22" class="label">Planner guides revision</text>
+      <text x="66" y="44" class="body">Daily sessions, progress, weak topics</text>
+    </g>
+    <path d="M386 68C444 78 473 105 496 152" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="496" cy="152" r="46" fill="#10213a" stroke="#2563eb"/>
+    <text x="467" y="144" class="micro">MASTER</text>
+    <text x="463" y="166" class="micro">TOPICS</text>
+  </g>
+</svg>

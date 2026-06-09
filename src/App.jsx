@@ -353,6 +353,7 @@ function App() {
                 onBack={() => setActiveView('libraries')}
                 openReader={openReader}
                 openAiForLibrary={openAiForLibrary}
+                setActiveView={setActiveView}
               />
             )}
 
@@ -827,7 +828,7 @@ function LibrariesPage({ libraries, selectedLibraryId, openLibrary, openAiForLib
   );
 }
 
-function LibraryDetailPage({ library, onBack, openReader, openAiForLibrary }) {
+function LibraryDetailPage({ library, onBack, openReader, openAiForLibrary, setActiveView }) {
   return (
     <div className="space-y-5">
       <section className="glass-panel rounded-[1.75rem] p-5 sm:p-6">
@@ -858,6 +859,20 @@ function LibraryDetailPage({ library, onBack, openReader, openAiForLibrary }) {
               >
                 <Bot size={18} />
                 Ask Skulmate AI
+              </button>
+              <button
+                onClick={() => setActiveView('planner')}
+                className="inline-flex items-center gap-2 rounded-2xl border border-emerald-400/40 bg-emerald-400/10 px-5 py-3 font-semibold text-emerald-200"
+              >
+                <Sparkles size={18} />
+                AI Plan Revision
+              </button>
+              <button
+                onClick={() => setActiveView('planner')}
+                className="inline-flex items-center gap-2 rounded-2xl border border-[rgba(var(--line),0.75)] px-5 py-3 font-semibold"
+              >
+                <ListChecks size={18} />
+                Manual Task
               </button>
               <button className="inline-flex items-center gap-2 rounded-2xl border border-[rgba(var(--line),0.75)] px-5 py-3 font-semibold">
                 <Upload size={18} />
@@ -934,7 +949,7 @@ function LibraryDetailPage({ library, onBack, openReader, openAiForLibrary }) {
   );
 }
 
-function AiLearnPage({
+function LegacyAiLearnPage({
   libraries,
   selectedLibrary,
   setSelectedLibraryId,
@@ -1091,6 +1106,438 @@ function AiLearnPage({
   );
 }
 
+function AiLearnPage({
+  libraries,
+  selectedLibrary,
+  setSelectedLibraryId,
+  mobileLibraryPanel,
+  setMobileLibraryPanel,
+  chatMessages,
+  chatDraft,
+  setChatDraft,
+  sendChatMessage,
+  openReader,
+}) {
+  const [mobileContextOpen, setMobileContextOpen] = useState(false);
+  const [activeChatId, setActiveChatId] = useState(selectedLibrary.chats[0]?.id ?? 'new-chat');
+  const activeChat =
+    selectedLibrary.chats.find((chat) => chat.id === activeChatId) ?? selectedLibrary.chats[0];
+  const studyActions = ['Summarize Unit 2', 'Generate quiz', 'Create flashcards', 'Plan this week'];
+
+  function selectLibrary(libraryId) {
+    const nextLibrary = libraries.find((library) => library.id === libraryId);
+    setSelectedLibraryId(libraryId);
+    setActiveChatId(nextLibrary?.chats[0]?.id ?? 'new-chat');
+  }
+
+  return (
+    <div className="grid min-h-[calc(100svh-8rem)] gap-4 xl:grid-cols-[320px_minmax(0,1fr)_340px]">
+      <StudyWorkspaceRail
+        libraries={libraries}
+        selectedLibrary={selectedLibrary}
+        setSelectedLibraryId={selectLibrary}
+        activeChatId={activeChat?.id}
+        setActiveChatId={setActiveChatId}
+        className="hidden xl:flex"
+      />
+
+      <section className="glass-panel flex min-h-[calc(100svh-8rem)] flex-col overflow-hidden rounded-[1.5rem] sm:rounded-[1.75rem] xl:min-h-[calc(100vh-8rem)]">
+        <div className="border-b border-[rgba(var(--line),0.62)] p-3 sm:p-5">
+          <div className="flex items-center justify-between gap-3">
+            <div className="flex min-w-0 items-center gap-3">
+              <button
+                onClick={() => setMobileLibraryPanel(true)}
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-[rgba(var(--line),0.75)] xl:hidden"
+                aria-label="Open libraries and chats"
+              >
+                <Menu size={18} />
+              </button>
+              <LibraryBadge library={selectedLibrary} />
+              <div className="min-w-0">
+                <p className="truncate text-sm font-semibold text-blue-300">Skulmate AI</p>
+                <h2 className="truncate text-base font-semibold sm:text-lg">
+                  {selectedLibrary.title}
+                </h2>
+              </div>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                onClick={() => setMobileContextOpen(true)}
+                className="flex h-10 w-10 items-center justify-center rounded-2xl border border-[rgba(var(--line),0.75)] xl:hidden"
+                aria-label="Open resources and tools"
+              >
+                <FolderOpen size={18} />
+              </button>
+              <button
+                className="flex h-10 w-10 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-glow"
+                aria-label="New chat"
+              >
+                <Plus size={20} />
+              </button>
+            </div>
+          </div>
+
+          <div className="mt-3 flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar">
+            <span className="shrink-0 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1.5 text-xs font-semibold text-emerald-300">
+              AI scope: {selectedLibrary.resources.length} resources
+            </span>
+            {selectedLibrary.resources.map((resource) => (
+              <button
+                key={resource.id}
+                onClick={() => openReader(resource.id, selectedLibrary.id)}
+                className="shrink-0 rounded-full border border-[rgba(var(--line),0.72)] bg-[rgba(var(--surface-2),0.58)] px-3 py-1.5 text-xs font-semibold text-[rgb(var(--muted))] transition hover:border-blue-400 hover:text-[rgb(var(--text))]"
+              >
+                {resource.name.replace(/\.(pdf|jpg|docx)$/i, '')}
+              </button>
+            ))}
+          </div>
+
+          <div className="mt-2 flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar xl:hidden">
+            {selectedLibrary.chats.map((chat) => (
+              <button
+                key={chat.id}
+                onClick={() => setActiveChatId(chat.id)}
+                className={`shrink-0 rounded-full px-3 py-1.5 text-xs font-semibold ${
+                  activeChat?.id === chat.id
+                    ? 'bg-blue-600 text-white shadow-glow'
+                    : 'border border-[rgba(var(--line),0.72)] text-[rgb(var(--muted))]'
+                }`}
+              >
+                {chat.title}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="flex-1 space-y-4 overflow-y-auto px-3 py-4 sm:p-5">
+          <div className="mx-auto max-w-xl rounded-3xl border border-blue-400/20 bg-blue-600/10 px-4 py-3 text-center">
+            <p className="text-sm font-semibold text-blue-200">
+              {activeChat?.title ?? 'New study chat'}
+            </p>
+            <p className="mt-1 text-xs leading-5 text-[rgb(var(--muted))]">
+              This conversation stays inside {selectedLibrary.title} and uses its resources as
+              study context.
+            </p>
+          </div>
+
+          {chatMessages.map((message, index) => (
+            <ChatBubble key={`${message.role}-${index}`} message={message} />
+          ))}
+        </div>
+
+        <div className="border-t border-[rgba(var(--line),0.62)] bg-[rgba(var(--bg),0.72)] p-3 backdrop-blur-xl sm:p-5">
+          <div className="mb-3 flex gap-2 overflow-x-auto pb-1 no-scrollbar">
+            {studyActions.map((action) => (
+              <button
+                key={action}
+                onClick={() => setChatDraft(action)}
+                className="shrink-0 rounded-full border border-[rgba(var(--line),0.72)] bg-[rgba(var(--surface-2),0.46)] px-3 py-2 text-sm font-medium text-[rgb(var(--muted))] transition hover:border-blue-400 hover:text-[rgb(var(--text))]"
+              >
+                {action}
+              </button>
+            ))}
+          </div>
+          <form
+            data-testid="ai-chat-form"
+            onSubmit={sendChatMessage}
+            className="flex items-end gap-2"
+          >
+            <button
+              type="button"
+              onClick={() => setMobileContextOpen(true)}
+              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[rgba(var(--line),0.72)] text-[rgb(var(--muted))]"
+              aria-label="Attach or view resources"
+            >
+              <Plus size={20} />
+            </button>
+            <textarea
+              data-testid="ai-chat-input"
+              value={chatDraft}
+              rows={1}
+              onChange={(event) => setChatDraft(event.target.value)}
+              onKeyDown={(event) => {
+                if (event.key === 'Enter' && !event.shiftKey) {
+                  sendChatMessage(event);
+                }
+              }}
+              className="max-h-32 min-h-12 min-w-0 flex-1 resize-none rounded-2xl border border-[rgba(var(--line),0.75)] bg-[rgba(var(--surface-2),0.72)] px-4 py-3 text-[rgb(var(--text))] outline-none focus:border-blue-400"
+              placeholder={`Ask about ${selectedLibrary.title}`}
+            />
+            <button
+              data-testid="ai-chat-send"
+              type="submit"
+              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-glow"
+              aria-label="Send message"
+            >
+              <Send size={19} />
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <AiContextPanel
+        selectedLibrary={selectedLibrary}
+        activeChat={activeChat}
+        openReader={openReader}
+        setChatDraft={setChatDraft}
+        className="hidden xl:block"
+      />
+
+      {mobileLibraryPanel && (
+        <div className="fixed inset-0 z-50 bg-black/55 p-3 backdrop-blur-sm xl:hidden">
+          <div className="glass-panel h-full overflow-y-auto rounded-[1.5rem] p-4">
+            <div className="mb-4 flex items-center justify-between">
+              <div>
+                <p className="text-sm font-semibold text-blue-300">Study workspace</p>
+                <h2 className="text-xl font-semibold">Libraries & chats</h2>
+              </div>
+              <button
+                onClick={() => setMobileLibraryPanel(false)}
+                className="flex h-10 w-10 items-center justify-center rounded-2xl border border-[rgba(var(--line),0.75)]"
+                aria-label="Close libraries"
+              >
+                <X size={18} />
+              </button>
+            </div>
+            <StudyWorkspaceRail
+              libraries={libraries}
+              selectedLibrary={selectedLibrary}
+              setSelectedLibraryId={(id) => {
+                selectLibrary(id);
+                setMobileLibraryPanel(false);
+              }}
+              activeChatId={activeChat?.id}
+              setActiveChatId={(id) => {
+                setActiveChatId(id);
+                setMobileLibraryPanel(false);
+              }}
+              compact
+            />
+          </div>
+        </div>
+      )}
+
+      {mobileContextOpen && (
+        <div className="fixed inset-0 z-50 flex items-end bg-black/55 p-3 backdrop-blur-sm xl:hidden">
+          <div className="glass-panel max-h-[86svh] w-full overflow-y-auto rounded-[1.5rem] p-4">
+            <div className="mb-4 flex items-center justify-between">
+              <div>
+                <p className="text-sm font-semibold text-blue-300">Study context</p>
+                <h2 className="text-xl font-semibold">{selectedLibrary.title}</h2>
+              </div>
+              <button
+                onClick={() => setMobileContextOpen(false)}
+                className="flex h-10 w-10 items-center justify-center rounded-2xl border border-[rgba(var(--line),0.75)]"
+                aria-label="Close study context"
+              >
+                <X size={18} />
+              </button>
+            </div>
+            <AiContextPanel
+              selectedLibrary={selectedLibrary}
+              activeChat={activeChat}
+              openReader={openReader}
+              setChatDraft={(draft) => {
+                setChatDraft(draft);
+                setMobileContextOpen(false);
+              }}
+            />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function StudyWorkspaceRail({
+  libraries,
+  selectedLibrary,
+  setSelectedLibraryId,
+  activeChatId,
+  setActiveChatId,
+  compact = false,
+  className = '',
+}) {
+  return (
+    <aside
+      className={`${
+        compact ? 'flex flex-col' : 'glass-panel flex flex-col rounded-[1.5rem] p-4'
+      } ${className}`}
+    >
+      <div className="mb-4 flex items-center justify-between">
+        <div>
+          <p className="text-sm font-semibold text-blue-300">Workspace</p>
+          <h2 className="text-xl font-semibold">Libraries</h2>
+        </div>
+        {!compact && (
+          <button
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-[rgba(var(--line),0.72)]"
+            aria-label="Collapse libraries"
+          >
+            <PanelLeftClose size={17} />
+          </button>
+        )}
+      </div>
+
+      <div className="space-y-2">
+        {libraries.map((library) => (
+          <button
+            key={library.id}
+            onClick={() => setSelectedLibraryId(library.id)}
+            className={`flex w-full items-center gap-3 rounded-2xl p-3 text-left transition ${
+              selectedLibrary.id === library.id
+                ? 'bg-blue-600 text-white shadow-glow'
+                : 'bg-[rgba(var(--surface-2),0.58)] text-[rgb(var(--text))] hover:bg-[rgba(var(--surface-2),0.86)]'
+            }`}
+          >
+            <LibraryBadge library={library} />
+            <div className="min-w-0 flex-1">
+              <p className="truncate font-semibold">{library.title}</p>
+              <p
+                className={`text-xs ${
+                  selectedLibrary.id === library.id ? 'text-blue-100' : 'text-[rgb(var(--muted))]'
+                }`}
+              >
+                {library.resources.length} resources
+              </p>
+            </div>
+          </button>
+        ))}
+      </div>
+
+      <div className="mt-5 border-t border-[rgba(var(--line),0.62)] pt-4">
+        <div className="mb-3 flex items-center justify-between">
+          <h3 className="font-semibold">Saved chats</h3>
+          <button className="flex h-8 w-8 items-center justify-center rounded-xl bg-blue-600 text-white" aria-label="New saved chat">
+            <Plus size={17} />
+          </button>
+        </div>
+        <div className="space-y-2">
+          {selectedLibrary.chats.map((chat) => (
+            <button
+              key={chat.id}
+              onClick={() => setActiveChatId(chat.id)}
+              className={`flex w-full items-center gap-3 rounded-2xl p-3 text-left transition ${
+                activeChatId === chat.id
+                  ? 'border border-blue-400/60 bg-blue-600/12'
+                  : 'bg-[rgba(var(--surface-2),0.5)]'
+              }`}
+            >
+              <MessageSquare size={18} className="shrink-0 text-blue-300" />
+              <div className="min-w-0 flex-1">
+                <p className="truncate text-sm font-semibold">{chat.title}</p>
+                <p className="text-xs text-[rgb(var(--muted))]">{chat.messages} messages</p>
+              </div>
+            </button>
+          ))}
+        </div>
+      </div>
+    </aside>
+  );
+}
+
+function AiContextPanel({ selectedLibrary, activeChat, openReader, setChatDraft, className = '' }) {
+  const revisionSessions = [
+    {
+      title: `${selectedLibrary.units[0]?.title ?? 'Active Unit'} revision`,
+      meta: 'Explanation, quiz, flashcards',
+      progress: selectedLibrary.progress,
+    },
+    {
+      title: 'Past paper practice',
+      meta: 'Timed questions from saved papers',
+      progress: 35,
+    },
+  ];
+
+  return (
+    <aside className={`space-y-4 ${className}`}>
+      <section className="glass-panel rounded-[1.5rem] p-4">
+        <div className="flex items-start gap-3">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-blue-600/15 text-blue-300">
+            <MessageSquare size={19} />
+          </div>
+          <div className="min-w-0">
+            <p className="text-sm font-semibold text-blue-300">Current chat</p>
+            <h3 className="truncate text-lg font-semibold">{activeChat?.title ?? 'New study chat'}</h3>
+            <p className="mt-1 text-sm leading-5 text-[rgb(var(--muted))]">
+              Saved inside {selectedLibrary.title}. Pin strong explanations as notes after the
+              session.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="glass-panel rounded-[1.5rem] p-4">
+        <div className="mb-3 flex items-center justify-between">
+          <h2 className="text-lg font-semibold">Resources in scope</h2>
+          <span className="rounded-full bg-emerald-400/10 px-2.5 py-1 text-xs font-semibold text-emerald-300">
+            {selectedLibrary.resources.length}
+          </span>
+        </div>
+        <div className="space-y-2">
+          {selectedLibrary.resources.slice(0, 4).map((resource) => (
+            <button
+              key={resource.id}
+              onClick={() => openReader(resource.id, selectedLibrary.id)}
+              className="flex w-full items-center gap-3 rounded-2xl bg-[rgba(var(--surface-2),0.62)] p-3 text-left"
+            >
+              <FileBadge type={resource.type} />
+              <div className="min-w-0 flex-1">
+                <p className="truncate text-sm font-semibold">{resource.name}</p>
+                <p className="text-xs text-[rgb(var(--muted))]">{resource.status}</p>
+              </div>
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="glass-panel rounded-[1.5rem] p-4">
+        <h2 className="text-lg font-semibold">Revision sessions</h2>
+        <div className="mt-3 space-y-3">
+          {revisionSessions.map((session) => (
+            <button
+              key={session.title}
+              onClick={() => setChatDraft(`Start ${session.title}`)}
+              className="w-full rounded-2xl border border-[rgba(var(--line),0.62)] bg-[rgba(var(--surface-2),0.5)] p-3 text-left"
+            >
+              <div className="flex items-center justify-between gap-3">
+                <div className="min-w-0">
+                  <p className="truncate text-sm font-semibold">{session.title}</p>
+                  <p className="mt-1 truncate text-xs text-[rgb(var(--muted))]">{session.meta}</p>
+                </div>
+                <span className="text-sm font-semibold text-blue-300">{session.progress}%</span>
+              </div>
+              <ProgressBar value={session.progress} className="mt-3" />
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="glass-panel rounded-[1.5rem] p-4">
+        <h2 className="text-lg font-semibold">AI tools</h2>
+        <div className="mt-3 grid grid-cols-2 gap-2">
+          {[
+            [Lightbulb, 'Explain'],
+            [ListChecks, 'Practice'],
+            [BookOpen, 'Flashcards'],
+            [CalendarDays, 'Plan'],
+          ].map(([Icon, label]) => (
+            <button
+              key={label}
+              onClick={() => setChatDraft(label)}
+              className="rounded-2xl border border-[rgba(var(--line),0.62)] bg-[rgba(var(--surface-2),0.55)] p-3 text-left transition hover:border-blue-400/60"
+            >
+              <Icon size={19} className="text-blue-300" />
+              <p className="mt-2 text-sm font-semibold">{label}</p>
+            </button>
+          ))}
+        </div>
+      </section>
+    </aside>
+  );
+}
+
 function PlannerPage({ libraries, checkedPlan, setCheckedPlan, openAiForLibrary }) {
   const completed = weeklyPlan.filter((_, index) => checkedPlan[index]).length;
 
@@ -1106,6 +1553,73 @@ function PlannerPage({ libraries, checkedPlan, setCheckedPlan, openAiForLibrary 
             <Sparkles size={18} />
             Generate Plan
           </button>
+        </div>
+
+        <div className="mt-6 grid gap-4 lg:grid-cols-[1.08fr_0.92fr]">
+          <div className="rounded-[1.5rem] border border-blue-400/25 bg-blue-600/10 p-4 sm:p-5">
+            <div className="flex items-start gap-3">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-glow">
+                <Sparkles size={20} />
+              </div>
+              <div>
+                <p className="font-semibold text-blue-100">AI Plan Builder</p>
+                <p className="mt-1 text-sm leading-6 text-[rgb(var(--muted))]">
+                  Skulmate can build a week from your library resources, weak topics, highlights,
+                  and exam date. You approve and edit before it becomes your plan.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              <PlanField label="Preparing for" value="CAT / Exam" />
+              <PlanField label="Time per day" value="45 minutes" />
+              <PlanField label="Due date" value="Mar 28" />
+              <PlanField label="Focus mode" value="Weak topics + past papers" />
+            </div>
+
+            <div className="mt-4 flex flex-wrap gap-2">
+              {['Use highlights', 'Include past papers', 'Make flashcards', 'Track confidence'].map(
+                (chip) => (
+                  <span
+                    key={chip}
+                    className="rounded-full border border-blue-300/25 bg-blue-300/10 px-3 py-1.5 text-xs font-semibold text-blue-100"
+                  >
+                    {chip}
+                  </span>
+                ),
+              )}
+            </div>
+
+            <button className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-blue-600 px-5 py-3 font-semibold text-white shadow-glow sm:w-auto">
+              <Sparkles size={18} />
+              Generate editable plan
+            </button>
+          </div>
+
+          <div className="rounded-[1.5rem] border border-[rgba(var(--line),0.62)] bg-[rgba(var(--surface-2),0.48)] p-4 sm:p-5">
+            <div className="flex items-start gap-3">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-emerald-400/15 text-emerald-300">
+                <ListChecks size={20} />
+              </div>
+              <div>
+                <p className="font-semibold">Manual Study Block</p>
+                <p className="mt-1 text-sm leading-6 text-[rgb(var(--muted))]">
+                  Add a task yourself when you already know the resource, topic, and time.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-4 space-y-3">
+              <PlanField label="Library" value="Business Law" />
+              <PlanField label="Task" value="Read highlight + answer 10 questions" />
+              <PlanField label="Duration" value="30 minutes" />
+            </div>
+
+            <button className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-emerald-400/35 bg-emerald-400/10 px-5 py-3 font-semibold text-emerald-200">
+              <Plus size={18} />
+              Add manual task
+            </button>
+          </div>
         </div>
 
         <div className="mt-6 space-y-3">
@@ -1161,6 +1675,35 @@ function PlannerPage({ libraries, checkedPlan, setCheckedPlan, openAiForLibrary 
           />
         </section>
         <section className="glass-panel rounded-[1.75rem] p-5">
+          <p className="text-sm font-semibold text-blue-300">Today</p>
+          <h2 className="mt-1 text-xl font-semibold">Guided Revision</h2>
+          <div className="mt-4 rounded-2xl bg-[rgba(var(--surface-2),0.62)] p-4">
+            <p className="font-semibold">Business Law - Unit 2</p>
+            <p className="mt-1 text-sm text-[rgb(var(--muted))]">
+              Read highlights, ask AI, answer questions, review flashcards.
+            </p>
+            <div className="mt-4 space-y-2">
+              {['Read saved highlights', 'AI explanation', '10 practice questions', '5 flashcards'].map(
+                (step, index) => (
+                  <div key={step} className="flex items-center gap-3 text-sm">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-600/15 text-xs font-semibold text-blue-300">
+                      {index + 1}
+                    </span>
+                    <span>{step}</span>
+                  </div>
+                ),
+              )}
+            </div>
+            <button
+              onClick={() => openAiForLibrary('business-law')}
+              className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-blue-600 px-4 py-3 font-semibold text-white shadow-glow"
+            >
+              <Play size={17} fill="currentColor" />
+              Start Revision
+            </button>
+          </div>
+        </section>
+        <section className="glass-panel rounded-[1.75rem] p-5">
           <h2 className="text-xl font-semibold">Revision Rules</h2>
           <div className="mt-4 space-y-3">
             {['Prioritize exam units', 'Mix notes and questions', 'Revisit weak topics'].map((rule) => (
@@ -1177,6 +1720,22 @@ function PlannerPage({ libraries, checkedPlan, setCheckedPlan, openAiForLibrary 
 }
 
 function PdfReaderPage({ library, resource, onBack, openAiForLibrary }) {
+  const savedHighlights = [
+    {
+      title: 'Consideration definition',
+      page: 4,
+      text: 'Consideration is the value exchanged by the parties.',
+      status: 'Flashcard ready',
+    },
+    {
+      title: 'Contract elements',
+      page: 4,
+      text: 'Offer, acceptance, consideration, intention, capacity, and legality.',
+      status: 'Added to plan',
+    },
+  ];
+  const bookmarks = ['Page 4 - Contract Formation', 'Page 8 - Consideration Exceptions'];
+
   return (
     <div className="grid gap-5 xl:grid-cols-[1fr_340px]">
       <section className="glass-panel min-h-[78vh] overflow-hidden rounded-[1.75rem]">
@@ -1265,6 +1824,55 @@ function PdfReaderPage({ library, resource, onBack, openAiForLibrary }) {
 
       <aside className="space-y-5">
         <section className="glass-panel rounded-[1.75rem] p-5">
+          <div className="flex items-center justify-between gap-3">
+            <div>
+              <p className="text-sm font-semibold text-blue-300">Study memory</p>
+              <h2 className="text-xl font-semibold">Highlights</h2>
+            </div>
+            <span className="rounded-full bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">
+              AI aware
+            </span>
+          </div>
+
+          <div className="mt-4 space-y-3">
+            {savedHighlights.map((highlight) => (
+              <div
+                key={highlight.title}
+                className="rounded-2xl border border-[rgba(var(--line),0.62)] bg-[rgba(var(--surface-2),0.55)] p-4"
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <p className="font-semibold">{highlight.title}</p>
+                    <p className="mt-1 text-xs text-[rgb(var(--muted))]">Page {highlight.page}</p>
+                  </div>
+                  <span className="rounded-full bg-blue-600/15 px-2.5 py-1 text-xs font-semibold text-blue-300">
+                    {highlight.status}
+                  </span>
+                </div>
+                <p className="mt-3 text-sm leading-6 text-[rgb(var(--muted))]">
+                  {highlight.text}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="glass-panel rounded-[1.75rem] p-5">
+          <h2 className="text-xl font-semibold">Bookmarks</h2>
+          <div className="mt-4 space-y-2">
+            {bookmarks.map((bookmark) => (
+              <button
+                key={bookmark}
+                className="flex w-full items-center justify-between rounded-2xl bg-[rgba(var(--surface-2),0.62)] px-4 py-3 text-left text-sm font-semibold"
+              >
+                {bookmark}
+                <ChevronRight size={16} className="text-[rgb(var(--muted))]" />
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <section className="glass-panel rounded-[1.75rem] p-5">
           <h2 className="text-xl font-semibold">Notes</h2>
           <div className="mt-4 space-y-3">
             {[
@@ -1282,7 +1890,12 @@ function PdfReaderPage({ library, resource, onBack, openAiForLibrary }) {
         <section className="glass-panel rounded-[1.75rem] p-5">
           <h2 className="text-xl font-semibold">AI Actions</h2>
           <div className="mt-4 space-y-3">
-            {['Explain highlighted text', 'Generate questions', 'Add to revision plan'].map((action) => (
+            {[
+              'Explain highlighted text',
+              'Turn highlight into flashcard',
+              'Generate practice questions',
+              'Add weak topic to revision plan',
+            ].map((action) => (
               <button
                 key={action}
                 onClick={() => openAiForLibrary(library.id)}
@@ -1568,6 +2181,20 @@ function MetricPill({ icon: Icon, label, value }) {
       </div>
       <p className="mt-1 text-xs text-white/72">{label}</p>
     </div>
+  );
+}
+
+function PlanField({ label, value }) {
+  return (
+    <label className="block">
+      <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[rgb(var(--muted))]">
+        {label}
+      </span>
+      <input
+        className="mt-2 w-full rounded-2xl border border-[rgba(var(--line),0.72)] bg-[rgba(var(--surface),0.5)] px-4 py-3 text-sm font-semibold text-[rgb(var(--text))] outline-none transition focus:border-blue-400"
+        defaultValue={value}
+      />
+    </label>
   );
 }
 
